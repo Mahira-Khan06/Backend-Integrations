@@ -1,0 +1,8 @@
+{
+  "name": "17-rag-qa",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js",
+    "setup": "node setup.js"
+  }
+}

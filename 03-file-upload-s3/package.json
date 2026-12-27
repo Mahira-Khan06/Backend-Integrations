@@ -1,0 +1,7 @@
+{
+  "name": "03-file-upload-s3",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}

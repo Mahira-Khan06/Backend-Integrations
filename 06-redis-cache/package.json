@@ -1,0 +1,7 @@
+{
+  "name": "06-redis-cache",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}

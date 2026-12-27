@@ -1,0 +1,7 @@
+{
+  "name": "19-ai-rate-limit-cost-control",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}

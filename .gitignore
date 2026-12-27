@@ -1,0 +1,12 @@
+node_modules/
+.env*
+!.env.example
+*.db*
+*.log
+.firebase/
+.firebaserc
+*serviceAccount*.json
+*adminsdk*.json
+*.pem
+output/
+.DS_Store

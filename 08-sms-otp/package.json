@@ -1,0 +1,7 @@
+{
+  "name": "08-sms-otp",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}

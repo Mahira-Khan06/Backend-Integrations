@@ -1,0 +1,7 @@
+{
+  "name": "14-supabase-auth-storage-realtime",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}

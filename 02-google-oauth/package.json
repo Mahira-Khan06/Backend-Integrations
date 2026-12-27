@@ -1,0 +1,7 @@
+{
+  "name": "02-google-oauth",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}

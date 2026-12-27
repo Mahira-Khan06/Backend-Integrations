@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "source": "12-firebase-cloud-functions",
+    "runtime": "nodejs22",
+    "ignore": ["node_modules", ".env*", "*.log"]
+  }
+}

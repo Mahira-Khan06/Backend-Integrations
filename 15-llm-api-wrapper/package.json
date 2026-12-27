@@ -1,0 +1,7 @@
+{
+  "name": "15-llm-api-wrapper",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}

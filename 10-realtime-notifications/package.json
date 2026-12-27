@@ -1,0 +1,7 @@
+{
+  "name": "10-realtime-notifications",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}

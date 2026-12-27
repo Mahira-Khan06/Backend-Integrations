@@ -1,0 +1,7 @@
+{
+  "name": "18-structured-output-tool-calling",
+  "private": true,
+  "scripts": {
+    "dev": "node index.js"
+  }
+}
